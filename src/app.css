@@ -1,0 +1,71 @@
+:root {
+	--ink: #121212;
+	--ink-2: #363636;
+	--gray: #5a5a5a;
+	--gray-2: #727272;
+	--rule: #dfdfdf;
+	--paper: #ffffff;
+	--wash: #f7f7f5;
+
+	--masthead: 'UnifrakturMaguntia', 'Old English Text MT', serif;
+	--serif: 'Source Serif 4 Variable', Georgia, 'Times New Roman', serif;
+	--sans: 'Libre Franklin Variable', 'Helvetica Neue', Arial, sans-serif;
+
+	--page: 1200px;
+	--gutter: 20px;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html {
+	-webkit-text-size-adjust: 100%;
+	text-rendering: optimizeLegibility;
+	-webkit-font-smoothing: antialiased;
+}
+
+body {
+	margin: 0;
+	background: var(--paper);
+	color: var(--ink);
+	font-family: var(--serif);
+	font-optical-sizing: auto;
+	line-height: 1.4;
+}
+
+h1,
+h2,
+h3,
+p {
+	margin: 0;
+}
+
+a {
+	color: inherit;
+	text-decoration: none;
+}
+
+img {
+	display: block;
+	max-width: 100%;
+}
+
+:focus-visible {
+	outline: 2px solid var(--ink);
+	outline-offset: 3px;
+}
+
+.sr-only {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}
