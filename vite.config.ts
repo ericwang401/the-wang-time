@@ -15,7 +15,7 @@ export default defineConfig({
 			// (GitHub Pages, Cloudflare Pages, Netlify, Vercel, sites.duke.edu, ...).
 			adapter: adapter(),
 
-			// GitHub Pages serves the site from /<repo-name>; the deploy workflow sets BASE_PATH.
+			// Empty for the custom domain. Set BASE_PATH (e.g. /the-wang-time) to serve from a subfolder.
 			paths: {
 				base: (process.env.BASE_PATH ?? '') as '' | `/${string}`
 			}

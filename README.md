@@ -19,6 +19,5 @@ bun run dev      # http://localhost:5173
 bun run build    # static site in build/
 ```
 
-`build/` is plain HTML, CSS and JS, so it can go on any static host (Cloudflare Pages, Netlify,
-Vercel, GitHub Pages). For GitHub Pages under a project path, set `paths.base` in
-`vite.config.ts`.
+Pushing to `main` builds the site with GitHub Actions and deploys it to GitHub Pages at
+https://times.byeric.wang.
